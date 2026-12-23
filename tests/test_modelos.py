@@ -28,6 +28,15 @@ class TestMedidas(unittest.TestCase):
         self.assertEqual(medidas.intervalo(v, v, v, voltas=50), (0.0, 0.0))
 
 
+    def test_conta_rapida_igual_a_do_sklearn(self):
+        certas = ["positivo", "negativo", "neutro", "misto", "misto", "positivo"]
+        dadas = ["positivo", "misto", "fora", "misto", "negativo", "positivo"]
+        indice = {c: i for i, c in enumerate(medidas.CLASSES)}
+        em_numeros = lambda v: medidas.np.array([indice.get(x, 4) for x in v])
+        self.assertAlmostEqual(medidas._macro(em_numeros(certas), em_numeros(dadas)),
+                               medidas.f1(certas, dadas)["macro"], places=4)
+
+
 class Cliente:
     def __init__(self, texto, parada="end_turn"):
         self.messages, self.texto, self.parada, self.pedidos = self, texto, parada, []

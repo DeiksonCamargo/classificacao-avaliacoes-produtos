@@ -1,0 +1,139 @@
+{
+ "tamanhos": {
+  "treino": 7002,
+  "teste": 3001,
+  "amostra": 500
+ },
+ "classes": {
+  "misto": 2018,
+  "negativo": 3449,
+  "neutro": 409,
+  "positivo": 4127
+ },
+ "pisos": {
+  "comum": {
+   "macro": 0.1459,
+   "positivo": 0.5836,
+   "negativo": 0.0,
+   "neutro": 0.0,
+   "misto": 0.0
+  },
+  "regra": {
+   "macro": 0.5081,
+   "positivo": 0.8467,
+   "negativo": 0.6544,
+   "neutro": 0.2059,
+   "misto": 0.3256
+  }
+ },
+ "curva": [
+  {
+   "n": 100,
+   "media": 0.53,
+   "menor": 0.4795,
+   "maior": 0.5802,
+   "teste_inteiro": 0.5329,
+   "classes": {
+    "positivo": 0.8649,
+    "negativo": 0.7715,
+    "neutro": 0.1015,
+    "misto": 0.3823
+   },
+   "diferenca": [
+    -0.4369,
+    -0.34
+   ],
+   "segundos_por_texto": 0.0008181791602839026
+  },
+  {
+   "n": 300,
+   "media": 0.6487,
+   "menor": 0.6091,
+   "maior": 0.6882,
+   "teste_inteiro": 0.6537,
+   "classes": {
+    "positivo": 0.8888,
+    "negativo": 0.7997,
+    "neutro": 0.3952,
+    "misto": 0.5111
+   },
+   "diferenca": [
+    -0.3285,
+    -0.218
+   ],
+   "segundos_por_texto": 0.0005809102565861968
+  },
+  {
+   "n": 1000,
+   "media": 0.7638,
+   "menor": 0.7445,
+   "maior": 0.7818,
+   "teste_inteiro": 0.7586,
+   "classes": {
+    "positivo": 0.9157,
+    "negativo": 0.8291,
+    "neutro": 0.686,
+    "misto": 0.6244
+   },
+   "diferenca": [
+    -0.2066,
+    -0.1101
+   ],
+   "segundos_por_texto": 0.0008970403132177529
+  },
+  {
+   "n": 3000,
+   "media": 0.8228,
+   "menor": 0.8037,
+   "maior": 0.8365,
+   "teste_inteiro": 0.8186,
+   "classes": {
+    "positivo": 0.9456,
+    "negativo": 0.8576,
+    "neutro": 0.7858,
+    "misto": 0.7022
+   },
+   "diferenca": [
+    -0.1432,
+    -0.0545
+   ],
+   "segundos_por_texto": 0.0009206173542088785
+  },
+  {
+   "n": 7002,
+   "media": 0.8511,
+   "menor": 0.8511,
+   "maior": 0.8511,
+   "teste_inteiro": 0.8454,
+   "classes": {
+    "positivo": 0.9519,
+    "negativo": 0.8807,
+    "neutro": 0.8444,
+    "misto": 0.7273
+   },
+   "diferenca": [
+    -0.1197,
+    -0.0206
+   ],
+   "segundos_por_texto": 0.0012951736754366321
+  }
+ ],
+ "alcanca": null,
+ "llm": {
+  "modelo": "claude-haiku-5-5",
+  "f1": {
+   "macro": 0.9218,
+   "positivo": 0.9781,
+   "negativo": 0.9565,
+   "neutro": 0.8372,
+   "misto": 0.9154
+  },
+  "fora": 0,
+  "tokens": [
+   859,
+   84
+  ],
+  "dolares_por_mil": 0.128,
+  "segundos": 10.62
+ }
+}

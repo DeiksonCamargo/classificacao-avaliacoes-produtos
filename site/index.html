@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="papel">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quantos exemplos para dispensar o LLM? | Deikson Camargo</title>
+<meta name="description" content="Um modelo clássico e um LLM classificando as mesmas avaliações de produtos em português.">
+<meta property="og:title" content="Quantos exemplos para dispensar o LLM? | Deikson Camargo">
+<meta property="og:description" content="Um modelo clássico e um LLM classificando as mesmas avaliações de produtos em português.">
+<link rel="icon" type="image/png" href="/img/icone.png">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="pagina.css">
+<script src="/js/tema.js"></script>
+</head>
+<body>
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="/index.html#topo"><i></i>Deikson Camargo</a>
+    <div class="nav-links">
+      <a href="/index.html#projetos">Projetos</a>
+      <a href="/index.html#trabalho">Trabalho</a>
+      <a href="/index.html#trajetoria">Trajetória</a>
+      <a href="/index.html#contato">Contato</a>
+      <button class="tema-btn" type="button">◐</button>
+      <a class="nav-cta" href="https://www.linkedin.com/in/deikson-camargo/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap estudo">
+  <header class="abre">
+    <h1>Quantos exemplos para dispensar o LLM?</h1>
+    <p>Treinei um modelo clássico com cada vez mais avaliações de produtos etiquetadas por pessoas e comparei com o Claude Haiku 5.5, que recebeu só a definição de cada classe.</p>
+  </header>
+  <p id="estado" role="status">Carregando os dados.</p>
+  <noscript><p>Esta página precisa de JavaScript. Os números estão em <a href="dados.json">dados.json</a>.</p></noscript>
+
+  <div id="conteudo" hidden>
+    <section class="quadro" aria-labelledby="resposta">
+      <h2 id="resposta"></h2>
+      <p class="leitura" id="detalhe"></p>
+      <ul class="legenda">
+        <li><i class="s-classico"></i>Modelo clássico (média dos sorteios; a faixa vai do pior ao melhor)</li>
+        <li><i class="s-llm"></i>LLM sem exemplos</li>
+        <li><i class="s-regra"></i>Lista de palavras</li>
+      </ul>
+      <div class="rolar"><div id="curva"></div></div>
+      <p class="nota" id="nota-curva"></p>
+      <details><summary>Ver em tabela</summary><div class="tabela" id="t-curva"></div></details>
+    </section>
+
+    <section aria-labelledby="t-classes">
+      <h2 id="t-classes">Onde cada um erra</h2>
+      <p class="leitura" id="l-classes"></p>
+      <div class="tabela" id="t-por-classe"></div>
+    </section>
+
+    <section aria-labelledby="t-custo">
+      <h2 id="t-custo">Quanto custa</h2>
+      <p class="leitura" id="l-custo"></p>
+      <p><label>Segundos para etiquetar uma avaliação <input type="number" id="segundos" min="5" max="600" step="5" value="30"></label></p>
+      <div class="tabela" id="t-etiquetar"></div>
+      <p class="nota">Os 30 segundos são uma suposição minha; troque pelo seu número. Na base usada, cada texto passou por pelo menos duas pessoas, o que multiplica as horas.</p>
+    </section>
+
+    <section aria-labelledby="t-como">
+      <h2 id="t-como">Como foi feito</h2>
+      <p class="leitura" id="l-como"></p>
+      <h3>O que este resultado não mostra</h3>
+      <ul class="limites">
+        <li>A base é pública há anos. O LLM pode ter visto esses textos no treinamento, o que o favoreceria.</li>
+        <li>O neutro é raro: são poucas avaliações neutras na amostra, e o número dessa classe oscila muito.</li>
+        <li>São avaliações de 2018, de uma loja só, com quatro classes. Outro assunto pode dar outro ponto de virada.</li>
+        <li>O LLM foi chamado pelo Claude Code, e não pela API. O custo é estimado e o tempo não representa a API.</li>
+      </ul>
+      <p class="nota">Base: <a href="https://huggingface.co/datasets/lucasnil/repro">RePro</a>, de Silva e colegas (2024), feita a partir do B2W-Reviews01, da B2W Digital. Licença CC BY-NC-SA 4.0, uso não comercial. Nenhum texto da base é publicado aqui. <a href="https://github.com/DeiksonCamargo/classificacao-avaliacoes-produtos">Código no GitHub</a>.</p>
+    </section>
+  </div>
+</main>
+<div id="dica" role="tooltip" hidden></div>
+<script src="/js/site.js"></script>
+<script src="pagina.js"></script>
+</body>
+</html>

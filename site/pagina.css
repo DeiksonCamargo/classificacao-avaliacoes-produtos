@@ -1,0 +1,41 @@
+/* Só o que é desta página. Cores, fontes e menu vêm do portfólio (/css/site.css). */
+:root{--classico:#1c46d6;--llm:#a86400;--papel-grafico:#fbfbf9}
+html[data-tema=grafite]{--classico:#5f86ff;--llm:#c98a1b;--papel-grafico:#14161b}
+.estudo{padding-top:7rem;padding-bottom:4rem}
+.estudo section{padding:0;margin-top:4rem}
+.estudo [hidden]{display:none}
+.estudo h2{font-size:1.5rem;letter-spacing:-.02em;line-height:1.25;max-width:34ch}
+.estudo h3{font-size:1.05rem;margin:1.8rem 0 .6rem}
+.abre h1{font-size:clamp(2.3rem,6vw,4.2rem);letter-spacing:-.035em;line-height:1.02;margin-bottom:1rem;max-width:15ch}
+.abre p,.leitura{max-width:64ch;font-size:1.1rem;line-height:1.6;color:var(--muted)}
+.leitura{color:var(--ink);margin:.8rem 0 1.4rem}
+.estudo .quadro{margin-top:2.6rem;padding:clamp(1.1rem,3vw,2.2rem);background:var(--papel-grafico);border:1px solid var(--line);border-radius:12px}
+.quadro h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+.legenda{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;font-size:.92rem;color:var(--muted);margin-bottom:.6rem}
+.legenda li{display:flex;gap:.55rem;align-items:center}
+.legenda i{width:22px;height:0;flex:none;border-top:3px solid var(--classico)}
+.legenda .s-llm{border-color:var(--llm);border-top-style:dashed}
+.legenda .s-regra{border-color:var(--muted);border-top-style:dotted}
+.rolar{overflow-x:auto}
+#curva svg{display:block;width:100%;height:auto;font-size:13px;fill:var(--muted)}
+#curva .grade{stroke:var(--line)}
+#curva .faixa{fill:var(--classico);opacity:.16}
+#curva .classico{fill:none;stroke:var(--classico);stroke-width:2}
+#curva .ponto{fill:var(--classico);stroke:var(--papel-grafico);stroke-width:2}
+#curva .llm{stroke:var(--llm);stroke-width:2;stroke-dasharray:8 6}
+#curva .regra{stroke:var(--muted);stroke-width:2;stroke-dasharray:2 5}
+#curva .valor{fill:var(--ink);font-weight:600}
+#curva circle.alvo{fill:transparent;cursor:pointer}
+#dica{position:fixed;z-index:60;background:var(--ink);color:var(--bg);padding:.5rem .7rem;border-radius:8px;font-size:.86rem;white-space:pre;pointer-events:none}
+.nota{color:var(--muted);font-size:.92rem;line-height:1.6;max-width:76ch;margin:.8rem 0}
+.estudo details{margin-top:.6rem}
+.estudo summary{cursor:pointer;font-weight:600;min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:4px}
+.tabela{overflow-x:auto}
+.estudo table{border-collapse:collapse;min-width:min(100%,560px);font-size:.95rem;font-variant-numeric:tabular-nums}
+.estudo th,.estudo td{padding:.55rem 1rem .55rem 0;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.estudo th:first-child,.estudo td:first-child{text-align:left}
+.estudo th{font-weight:600;color:var(--muted);font-size:.88rem}
+.estudo input{width:6rem;margin-left:.6rem;padding:.4rem .6rem;min-height:44px;font:inherit;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:8px}
+.limites{max-width:66ch;line-height:1.7;padding-left:1.1rem}
+@media(max-width:700px){.abre,.estudo section>h2,.quadro h2,.leitura{text-align:center}.abre h1,.abre p,.estudo h2,.leitura{margin-inline:auto}.legenda{justify-content:center}}
+@media(max-width:700px){#curva svg{font-size:12px}.estudo table{font-size:.86rem}.estudo th{white-space:normal;vertical-align:bottom;font-size:.78rem}.estudo th,.estudo td{padding-right:.55rem}.estudo th:last-child,.estudo td:last-child{padding-right:0}}
