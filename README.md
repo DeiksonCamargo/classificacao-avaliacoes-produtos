@@ -19,6 +19,8 @@ F1 macro vai de 0 a 1 e pesa as quatro classes por igual. Todos foram medidos na
 avaliações, fora do treino. Abaixo de 7.002, cada tamanho é a média de 5 sorteios. Com todos os
 exemplos, a diferença para o LLM fica entre 0,02 e 0,12 (intervalo de 95% por reamostragem).
 
+![Desenho da comparação: avaliações públicas em português são divididas em 7.002 de treino e 500 de prova. O modelo clássico treina com 100 a 7.002 exemplos e o Claude Haiku recebe só a definição das quatro classes. Na mesma prova, o clássico chega a 0,85 e o LLM a 0,92.](docs/desenho.webp)
+
 ## Por classe
 
 | Classe | Clássico com 7.002 | LLM |
